@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Inkeys 插件：SecRandom 闪抽（sectl.secrandom）。
+
+  生成之前先在 SDK 仓库的 dotnet\ 目录打包运行时库：
+      dotnet pack src\Inkeys.Plugin -c Release
+  本工程经 nuget.config 的本机包源引用它；生成之后的插件目录在 out\<配置>\sectl.secrandom\。
+-->
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>SecRandom.InkeysPlugin</AssemblyName>
+    <RootNamespace>SecRandom.InkeysPlugin</RootNamespace>
+    <Version>1.0.0</Version>
+    <Authors>AlanCRL</Authors>
+    <Copyright>Copyright (C) AlanCRL</Copyright>
+
+    <!-- 与 plugin.json 里的 id 完全一致。 -->
+    <InkeysPluginId>sectl.secrandom</InkeysPluginId>
+    <!-- 插件类的完整类名：SDK 据此生成入口。 -->
+    <InkeysPluginClass>SecRandom.InkeysPlugin.SecRandomPlugin</InkeysPluginClass>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Inkeys.Plugin" Version="0.2.0" />
+    <!--
+      SecRandom 官方集成 SDK（GPL-3.0-only，目标 net8.0，在 net10.0 上使用）。
+      排除 contentFiles：包里的 official-proof.json 只有结果通知与浮窗联动需要，自动化 IPC 用不到，不带进插件目录。
+    -->
+    <PackageReference Include="SecRandom.Integration.Client" Version="1.2.0" ExcludeAssets="contentFiles" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- 主栏组件的图标：按原来的相对路径复制进插件目录。settings.json 由 SDK 自动复制。 -->
+    <None Update="icons\quick-draw.svg" InkeysPluginContent="true" />
+  </ItemGroup>
+
+</Project>

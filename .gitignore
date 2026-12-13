@@ -1,0 +1,13 @@
+# 生成输出：布局目录在 out\，生成产物与中间文件在 bin\、obj\
+out/
+bin/
+obj/
+
+# Visual Studio / Rider
+.vs/
+.idea/
+*.user
+*.suo
+
+# 工程旁的用户属性文件（本机的 Inkeys.exe 路径等）
+Inkeys.Plugin.user.props

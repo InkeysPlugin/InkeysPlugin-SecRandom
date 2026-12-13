@@ -1,0 +1,14 @@
+# 文本文件在工作区一律使用 CRLF
+* text=auto eol=crlf
+
+*.cs      text eol=crlf
+*.csproj  text eol=crlf
+*.json    text eol=crlf
+*.md      text eol=crlf
+*.config  text eol=crlf
+*.svg     text eol=crlf
+
+*.png binary
+*.ico binary
+*.dll binary
+*.exe binary

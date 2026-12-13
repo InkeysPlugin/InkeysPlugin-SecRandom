@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "Inkeys": {
+      "commandName": "Executable",
+      "executablePath": "$(InkeysDebugExe)",
+      "commandLineArgs": "--plugin-dev-dir \"$(InkeysPluginLayoutDir)\""
+    }
+  }
+}
