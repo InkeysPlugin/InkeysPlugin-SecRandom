@@ -1,12 +1,15 @@
 # SecRandom 闪抽插件
 
-Inkeys 的第三方插件：在主栏上添加一个“闪抽”按钮，点击后通过 [SecRandom](https://github.com/SECTL/SecRandom) 的自动化 IPC 让它执行一次快速抽取，由 SecRandom 显示抽取结果。
+<img src="icon.png" width="96" align="right" alt="SecRandom 图标" />
+
+[Inkeys](https://github.com/Alan-CRL/Inkeys) 的第三方插件：在主栏上添加一个“闪抽”按钮，点击后通过 [SecRandom](https://github.com/SECTL/SecRandom) 的自动化 IPC 让它执行一次快速抽取，由 SecRandom 显示抽取结果。
 
 抽取功能由 SecRandom 提供，通过 [SecRandom 集成 SDK](https://github.com/SECTL/SecRandom-Integration-SDK) 联动。
 
 - 插件 ID：`sectl.secrandom`
-- 作者：AlanCRL
+- 作者：AlanCRL、黎泽懿_Aionflux
 - 许可证：GPL-3.0-only（见 [LICENSE](LICENSE) 与下文“许可证”）
+- 仓库：https://github.com/Alan-CRL/InkeysPlugin-SecRandom
 
 ## 使用前提
 
@@ -19,7 +22,7 @@ Inkeys 的第三方插件：在主栏上添加一个“闪抽”按钮，点击�
 Inkeys 自带一份本插件的安装版（内置第三方插件）：在设置的“插件”页找到 SecRandom 闪抽，点“安装”即可，安装后的启用、卸载、升级与降级都在它的详情页里。也可以手动安装：
 
 1. 把整个插件目录 `sectl.secrandom\` 放进 Inkeys 程序目录下的 `Inkeys\Plugin\`。
-2. 在 Inkeys 设置的“插件”页打开“第三方插件”总开关，再启用本插件，重启 Inkeys。
+2. 在 Inkeys 设置的“插件”页的“内置插件”块里启用本插件，重启 Inkeys。本插件是内置第三方插件，不受“第三方插件”总开关影响。
 3. 在设置的组件页把“SecRandom 闪抽”加入主栏。
 
 ## 设置项
@@ -40,7 +43,7 @@ Inkeys 自带一份本插件的安装版（内置第三方插件）：在设置�
 
 ## 从源码生成
 
-需要 .NET SDK 10 或更高版本，以及 [Inkeys 插件 SDK](../SDK)。
+需要 .NET SDK 10 或更高版本，以及 Inkeys 插件 SDK。SDK 仓库暂未公开，公开后这里会给出地址。
 
 1. 把 SDK 仓库与本仓库并排放在同一目录下（`..\SDK\`），在 SDK 仓库的 `dotnet\` 目录打包 C# 运行时库：
 
@@ -62,4 +65,4 @@ Inkeys 自带一份本插件的安装版（内置第三方插件）：在设置�
 
 本插件以 GNU General Public License v3.0 only（GPL-3.0-only）发布，全文见 [LICENSE](LICENSE)。
 
-本插件依赖并随插件目录分发 `SecRandom.Integration.Client` 与 `SecRandom.Integration.Abstractions`（SECTL，GPL-3.0-only），因此整体只能以 GPL-3.0-only 分发。Inkeys 插件 SDK 的 C# 运行时库 `Inkeys.Plugin` 为 MIT 许可。
+本插件依赖并随插件目录分发 `SecRandom.Integration.Client` 与 `SecRandom.Integration.Abstractions`（SECTL，GPL-3.0-only），因此整体只能以 GPL-3.0-only 分发。插件图标 `icon.png` 取自 [SecRandom](https://github.com/SECTL/SecRandom) 仓库的 `resources/secrandom-icon-paper.png`（GPL-3.0）。Inkeys 插件 SDK 的 C# 运行时库 `Inkeys.Plugin` 为 MIT 许可。

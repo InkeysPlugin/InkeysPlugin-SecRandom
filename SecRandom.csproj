@@ -15,7 +15,7 @@
     <AssemblyName>SecRandom.InkeysPlugin</AssemblyName>
     <RootNamespace>SecRandom.InkeysPlugin</RootNamespace>
     <Version>1.0.0</Version>
-    <Authors>AlanCRL</Authors>
+    <Authors>AlanCRL, 黎泽懿_Aionflux</Authors>
     <Copyright>Copyright (C) AlanCRL</Copyright>
 
     <!-- 与 plugin.json 里的 id 完全一致。 -->
@@ -36,6 +36,8 @@
   <ItemGroup>
     <!-- 主栏组件的图标：按原来的相对路径复制进插件目录。settings.json 由 SDK 自动复制。 -->
     <None Update="icons\quick-draw.svg" InkeysPluginContent="true" />
+    <!-- 插件图标（清单的 icon 字段指向它）：Inkeys 插件页显示。 -->
+    <None Update="icon.png" InkeysPluginContent="true" />
   </ItemGroup>
 
 </Project>
