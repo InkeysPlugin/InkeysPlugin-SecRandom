@@ -9,7 +9,7 @@
 - 插件 ID：`sectl.secrandom`
 - 作者：AlanCRL、黎泽懿_Aionflux
 - 许可证：GPL-3.0-only（见 [LICENSE](LICENSE) 与下文“许可证”）
-- 仓库：https://github.com/Alan-CRL/InkeysPlugin-SecRandom
+- 仓库：https://github.com/InkeysPlugin/InkeysPlugin-SecRandom
 
 ## 使用前提
 
