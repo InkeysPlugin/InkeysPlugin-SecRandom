@@ -14,7 +14,7 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <AssemblyName>SecRandom.InkeysPlugin</AssemblyName>
     <RootNamespace>SecRandom.InkeysPlugin</RootNamespace>
-    <Version>1.0.0</Version>
+    <Version>1.0.1</Version>
     <Authors>AlanCRL, 黎泽懿_Aionflux</Authors>
     <Copyright>Copyright (C) AlanCRL</Copyright>
 
